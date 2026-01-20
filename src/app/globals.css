@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dental-white: #FFFFFF;
+  --color-surgical-chrome: #E0E5EC;
+  --color-xray-blue: #F0F8FF;
+  --color-deep-charcoal: #1A1A1A;
+
+  --font-outfit: var(--font-outfit);
+  --font-space-mono: var(--font-space-mono);
+  
+  --animate-liquid: liquid 0.8s ease-in-out infinite;
+  
+  @keyframes liquid {
+    0% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-5px) scale(1.02); }
+    100% { transform: translateY(0) scale(1); }
+  }
+}
+
+/* Custom Utilities */
+@utility glass {
+  backdrop-filter: blur(40px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Lenis Recommended CSS */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+body {
+  background-color: var(--color-dental-white);
+  color: var(--color-deep-charcoal);
+  font-family: var(--font-outfit), sans-serif;
+  overflow-x: hidden;
+}
