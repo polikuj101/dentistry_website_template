@@ -8,25 +8,36 @@
 
   --font-outfit: var(--font-outfit);
   --font-space-mono: var(--font-space-mono);
-  
+
   --animate-liquid: liquid 0.8s ease-in-out infinite;
-  
+
   @keyframes liquid {
-    0% { transform: translateY(0) scale(1); }
-    50% { transform: translateY(-5px) scale(1.02); }
-    100% { transform: translateY(0) scale(1); }
+    0% {
+      transform: translateY(0) scale(1);
+    }
+
+    50% {
+      transform: translateY(-5px) scale(1.02);
+    }
+
+    100% {
+      transform: translateY(0) scale(1);
+    }
   }
 }
 
 /* Custom Utilities */
 @utility glass {
-  backdrop-filter: blur(40px);
-  background: rgba(255, 255, 255, 0.05);
+  /* PERFORMANCE FIX: Disabled global blur */
+  /* backdrop-filter: blur(40px); */
+  background: rgba(255, 255, 255, 0.95);
+  /* High opacity fallback */
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 /* Lenis Recommended CSS */
-html.lenis, html.lenis body {
+html.lenis,
+html.lenis body {
   height: auto;
 }
 
